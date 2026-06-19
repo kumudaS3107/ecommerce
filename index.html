@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🛒 My E-Commerce Store</h1>
+    <nav>
+      <button class="active" onclick="filterProducts('All', this)">All</button>
+      <button onclick="filterProducts('Electronics', this)">Electronics</button>
+      <button onclick="filterProducts('Fashion', this)">Fashion</button>
+      <button onclick="filterProducts('Books', this)">Books</button>
+    </nav>
+    <div id="cart">Cart: <span id="cart-count">0</span> items</div>
+  </header>
+
+  <main>
+    <!-- Cart display section -->
+    <section id="cart-items"></section>
+
+    <!-- Product grid -->
+    <div id="product-grid"></div>
+  </main>
+
+  <footer>
+    <p>© 2026 My Store | Built with HTML, CSS & JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
